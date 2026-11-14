@@ -1,5 +1,7 @@
 # Draftbase example — Storefront
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdraftbase-co%2Fexample-ecommerce&env=DRAFTBASE_API_KEY&envDescription=Delivery-scoped%20Draftbase%20API%20key.%20Run%20npm%20run%20seed%20once%20first%20so%20the%20templates%20exist.&envLink=https%3A%2F%2Fdraftbase.co%2Fdocs&project-name=draftbase-storefront&repository-name=draftbase-storefront&demo-title=Draftbase%20Storefront&demo-url=https%3A%2F%2Fdemo-ecommerce.draftbase.co)
+
 A product catalogue with collections, image galleries and real checkout, built with
 [Next.js](https://nextjs.org) (`output: "export"`) and [Draftbase](https://draftbase.co).
 Everything renders at build time and deploys to GitHub Pages as static HTML.
